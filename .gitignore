@@ -1,0 +1,35 @@
+# Secrets & private keys (NEVER commit!)
+*.pem
+*.key
+*.jks
+*.keystore
+local.properties
+api_token.txt
+.env
+
+# Built APKs & release outputs (distributed via GitHub Releases)
+*.apk
+SHA256SUMS.txt
+release/
+
+# Android / Gradle build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+android/*.iml
+android/captures/
+android/.cxx/
+
+# Server runtime data
+server/data/
+server/__pycache__/
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini

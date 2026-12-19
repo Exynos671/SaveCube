@@ -1,0 +1,18 @@
+[Unit]
+Description=SaveCube Cloud Sync Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/savecube-server
+Environment=SAVESYNC_HOST=0.0.0.0
+Environment=SAVESYNC_PORT=8020
+Environment=SAVESYNC_DATA_DIR=/opt/savecube-server/data
+Environment=SAVESYNC_TOKEN_FILE=/opt/savecube-server/api_token.txt
+ExecStart=/usr/bin/python3 /opt/savecube-server/savesync_server.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

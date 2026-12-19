@@ -1,0 +1,16 @@
+services:
+  savecube-server:
+    build: .
+    container_name: savecube-server
+    restart: unless-stopped
+    ports:
+      - "8020:8020"
+    environment:
+      - SAVESYNC_HOST=0.0.0.0
+      - SAVESYNC_PORT=8020
+      - SAVESYNC_DATA_DIR=/data
+      - SAVESYNC_TOKEN_FILE=/data/api_token.txt
+      # Optional: set your own token instead of auto-generating /data/api_token.txt
+      # - SAVESYNC_API_TOKEN=sc3ds_your_custom_secret_token
+    volumes:
+      - ./data:/data

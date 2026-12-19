@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 3DS Cartridge / Cloud Disk Body -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:pathData="M28,32c0,-4.4 3.6,-8 8,-8h30l14,14v38c0,4.4 -3.6,8 -8,8H36c-4.4,0 -8,-3.6 -8,-8V32z" />
+    <!-- Glossy Cloud Emblem -->
+    <path
+        android:fillColor="#2EA7E0"
+        android:pathData="M43,66h24c5,0 9,-3.8 9,-8.5c0,-4.3 -3.2,-7.9 -7.4,-8.4C67.4,43.4 62.4,39 56.2,39c-5.6,0 -10.3,3.7 -11.9,8.8C39.6,48.5 36,52.4 36,57.2C36,62.1 39.1,66 43,66z" />
+    <!-- Sync Arrows -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,46l-6,6h4v7h4v-7h4z" />
+    <!-- Gold corner pin -->
+    <path
+        android:fillColor="#F04E23"
+        android:pathData="M65,24v12c0,1.7 1.3,3 3,3h12z" />
+</vector>
